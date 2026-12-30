@@ -1,4 +1,4 @@
-pip-audit
+popl-audit
 =========
 
 <!--- BADGES: START --->
